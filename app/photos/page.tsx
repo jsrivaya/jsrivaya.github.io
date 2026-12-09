@@ -21,7 +21,7 @@ const photos = [
   },
   {
     src: "/photos/mystic-mornings-tahoe.jpg",
-    description: "Mystic mornings in Tahoe.",
+    description: "Mystic mornings, Donner Lake.",
   },
   {
     src: "/photos/zurich-stroll.jpg",
