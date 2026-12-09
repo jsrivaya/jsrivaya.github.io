@@ -6,6 +6,7 @@ const experience = [
     period: "2026 – Present",
     bullets: [
       "AlpineOps is offline-first incident reporting built for ski patrol. When a patroller is on a head-injury call in a whiteout with no signal and cold fingers, the last thing they should be fighting is their software. AlpineOps was built around that reality, not in spite of it.",
+      "Built the repo as an agent-native codebase: an AGENTS.md contract, custom Claude Code subagents (code review, roadmap tracking, bug investigation), slash commands, and 15+ task-specific skills encoding team conventions, so AI coding agents work consistently across the whole stack.",
     ],
     href: "http://alpineops.app",
   },
@@ -110,6 +111,7 @@ const skills = [
   { label: "Cloud & Containerization", value: "AWS, Docker, OpenShift, Kubernetes (k8)" },
   { label: "Operating Systems", value: "Linux, Android (Runtime & Framework), Real-Time OS (Integrity, QNX)" },
   { label: "Tools & Platforms", value: "DevOps, CI/CD through GitHub Actions, Conan, JFrog Artifactory, Raspberry Pi, Coral TPU" },
+  { label: "AI-Assisted Engineering", value: "Claude Code, custom agents/skills/slash commands, agent-native repo design (AGENTS.md), AI-assisted TDD" },
 ];
 
 const sideProjects = [
