@@ -19,6 +19,14 @@ const photos = [
     src: "/photos/biarritz-sunset.jpg",
     description: "Sunset at the Rocher de la Vierge, Biarritz.",
   },
+  {
+    src: "/photos/mystic-mornings-tahoe.jpg",
+    description: "Mystic mornings in Tahoe.",
+  },
+  {
+    src: "/photos/zurich-stroll.jpg",
+    description: "Zurich stroll.",
+  },
 ];
 
 export default function Photos() {

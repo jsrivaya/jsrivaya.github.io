@@ -6,6 +6,14 @@ const projects: {
   tags: string[];
 }[] = [
   {
+    title: "Betty on the Bay",
+    description:
+      "A small business offering onboard experiences for couples aboard a 1958 Skagit Skimaster. Currently getting it off the ground.",
+    year: "2026",
+    url: "https://bettyonthebay.com",
+    tags: ["business", "boat", "experiences"],
+  },
+  {
     title: "AlpineOps",
     description:
       "The incident management system ski patrol actually wanted. Paperless incident reports from base to summit — offline-first, tablet-native, syncs when back in range. Built for the mountain, not the office.",

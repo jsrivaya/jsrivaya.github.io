@@ -27,12 +27,12 @@ export default function About() {
           I am a software engineer and engineering leader from Avilés, Spain, now based in the Bay Area.
         </p>
         <p>
-          I believe that investing in how teams build software — through lean engineering,
-          modern architectures, and a relentless focus on developer experience — is one of
+          I believe that investing in how teams build software, through lean engineering,
+          modern architectures, and a relentless focus on developer experience, is one of
           the highest-leverage things a technologist can do.
         </p>
         <p>
-          I am also deeply fascinated by robotics — the idea of machines that sense, reason,
+          I am also deeply fascinated by robotics. The idea of machines that sense, reason,
           and act in the physical world sits at the intersection of everything I find
           compelling about engineering.
         </p>
@@ -43,10 +43,10 @@ export default function About() {
           </p>
           <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "8px" }}>
             {[
-              "That tools shape thinking — the way teams build software determines what they can even imagine building.",
-              "That systems have leverage points — a small change in infrastructure or process can unlock disproportionate progress.",
-              "That the physical world meeting logic is the most interesting frontier — robotics especially, where code has real consequences.",
-              "That engineering is a form of advocacy — the how of building things matters as much as the what.",
+              "That tools shape thinking: the way teams build software determines what they can even imagine building.",
+              "That systems have leverage points. A small change in infrastructure or process can unlock disproportionate progress.",
+              "That the physical world meeting logic is the most interesting frontier, robotics especially, where code has real consequences.",
+              "That engineering is a form of advocacy. The how of building things matters as much as the what.",
             ].map((belief) => (
               <li key={belief} style={{ fontSize: "14px", color: "#555", paddingLeft: "12px", borderLeft: "2px solid #f0f0f0" }}>
                 {belief}

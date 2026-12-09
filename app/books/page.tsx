@@ -9,6 +9,11 @@ const currentlyReading = [
     author: "Charles T. Munger",
     href: "https://www.goodreads.com/book/show/245544703-poor-charlie-s-almanack",
   },
+  {
+    title: "Smile, or You're Doing it Wrong: A Journey from Rock Bottom to Redemption",
+    author: "Andy Glaze",
+    href: "https://www.goodreads.com/book/show/244994176",
+  },
 ];
 
 const groups = [
@@ -63,9 +68,9 @@ const groups = [
         lesson: "",
       },
       {
-        title: "Organized for Success",
-        author: "Stephanie Winston",
-        href: "https://www.goodreads.com/book/show/8675843-organized-for-success",
+        title: "Chief Inspiration Officer: How to Lead the Team Everyone Wants to Be On",
+        author: "Val Ries",
+        href: "https://www.goodreads.com/book/show/56858538-chief-inspiration-officer",
         lesson: "",
       },
       {
