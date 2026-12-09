@@ -5,7 +5,7 @@ const experience = [
     location: "CA",
     period: "2026 – Present",
     bullets: [
-      "AlpineOps is offline-first incident reporting built for ski patrol. When a patroller is on a head-injury call in a whiteout with no signal and cold fingers, the last thing they should be fighting is their software. AlpineOps was built around that reality, not in spite of it.",
+      "AlpineOps is an incident and risk management platform for ski area operations, offline-first and built for ski patrol. When a patroller is on a head-injury call in a whiteout with no signal and cold fingers, the last thing they should be fighting is their software. AlpineOps was built around that reality, not in spite of it.",
       "Built the repo as an agent-native codebase: an AGENTS.md contract, custom Claude Code subagents (code review, roadmap tracking, bug investigation), slash commands, and 15+ task-specific skills encoding team conventions, so AI coding agents work consistently across the whole stack.",
     ],
     href: "http://alpineops.app",

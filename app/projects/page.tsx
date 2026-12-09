@@ -16,7 +16,7 @@ const projects: {
   {
     title: "AlpineOps",
     description:
-      "The incident management system ski patrol actually wanted. Paperless incident reports from base to summit — offline-first, tablet-native, syncs when back in range. Built for the mountain, not the office.",
+      "An incident and risk management platform for ski area operations. Paperless incident reports from base to summit, offline-first, tablet-native, syncs when back in range. Built for the mountain, not the office.",
     year: "2026",
     url: "https://alpineops.app/",
     tags: ["offline-first", "tablet-native", "ski patrol", "incident management"],
