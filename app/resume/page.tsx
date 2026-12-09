@@ -174,8 +174,14 @@ const patents = [
 ];
 
 const affiliations = [
-  "Volunteer — Palisades Tahoe | Alpine Meadows Ski Patrol Lead Instructor",
-  "Mentor — BUILD.org (empowering at-risk youth through entrepreneurship)",
+  {
+    text: "Volunteer — Palisades Tahoe | Alpine Meadows Ski Patrol Lead Instructor",
+    href: "https://www.amnsp.org",
+  },
+  {
+    text: "Mentor — BUILD.org (empowering at-risk youth through entrepreneurship)",
+    href: "https://build.org",
+  },
 ];
 
 const label: React.CSSProperties = {
@@ -376,8 +382,14 @@ export default function Resume() {
       <div style={section}>
         <p style={label}>Affiliations</p>
         <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "6px" }}>
-          {affiliations.map((a) => (
-            <li key={a} style={{ fontSize: "14px", color: "#555" }}>{a}</li>
+          {affiliations.map(({ text, href }) => (
+            <li key={text} style={{ fontSize: "14px", color: "#555" }}>
+              {href ? (
+                <a href={href} target="_blank" rel="noopener noreferrer" className="entry-link" style={{ color: "#555" }}>{text}</a>
+              ) : (
+                text
+              )}
+            </li>
           ))}
         </ul>
       </div>
